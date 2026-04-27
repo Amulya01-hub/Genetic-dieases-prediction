@@ -1,0 +1,101 @@
+Disease,Inheritance_Probability (%),Prevention_Suggestion
+Diabetes,60,Healthy lifestyle
+Vision Loss,75,Eye checkup
+Asthma,30,Avoid pollution
+Heart Disease,50,Cardio checkups
+Cancer,20,Screening
+Migraine,40,Stress management
+Hypertension,55,Low salt intake
+Arthritis,35,Exercise
+Alzheimer's,25,Mental exercises
+Parkinson's,15,Regular checkups
+Obesity,65,Diet control
+Osteoporosis,45,Calcium intake
+Cholesterol,55,Healthy diet
+Epilepsy,30,Medication
+Depression,50,Therapy
+Anxiety,45,Relaxation
+Thyroid Disorder,60,Medication
+Kidney Disease,40,Hydration
+Liver Disease,50,Balanced diet
+Stroke,35,Medical checkups
+Tuberculosis,25,Vaccination
+Pneumonia,20,Rest
+Skin Cancer,20,Avoid smoking
+Lung Cancer,20,Avoid smoking
+Colon Cancer,25,Healthy diet
+Prostate Cancer,30,Screening
+Breast Cancer,10,Protection
+HIV/AIDS,15,Vaccination
+Hepatitis,20,Screening
+Leukemia,25,Screening
+Lymphoma,30,Medication
+Gout,20,Diet control
+Gallstones,15,Avoid gluten
+Celiac Disease,10,Medical supervision
+Multiple Sclerosis,5,Medical checkups
+Sickle Cell,10,Medical checkups
+Hemophilia,15,Medication
+Ulcers,20,Healthy diet
+Pancreatitis,25,Eye checkup
+Glaucoma,50,Eye checkup
+Cataract,60,Rest
+Sinusitis,25,Medication
+Eczema,20,Skin care
+Psoriasis,30,Skin care
+Vertigo,20,Avoid triggers
+Bronchitis,15,Medication
+Fibromyalgia,20,Physical therapy
+Dengue,25,Protection
+Malaria,10,Protection
+Chikungunya,10,Protection
+Diabetes,60,Healthy lifestyle
+Vision Loss,75,Eye checkup
+Asthma,30,Avoid pollution
+Heart Disease,50,Cardio checkups
+Cancer,20,Screening
+Migraine,40,Stress management
+Hypertension,55,Low salt intake
+Arthritis,35,Exercise
+Alzheimer's,25,Mental exercises
+Parkinson's,15,Regular checkups
+Obesity,65,Diet control
+Osteoporosis,45,Calcium intake
+Cholesterol,55,Healthy diet
+Epilepsy,30,Medication
+Depression,50,Therapy
+Anxiety,45,Relaxation
+Thyroid Disorder,60,Medication
+Kidney Disease,40,Hydration
+Liver Disease,50,Balanced diet
+Stroke,35,Medical checkups
+Tuberculosis,25,Vaccination
+Pneumonia,20,Rest
+Skin Cancer,20,Avoid smoking
+Lung Cancer,20,Avoid smoking
+Colon Cancer,25,Healthy diet
+Prostate Cancer,30,Screening
+Breast Cancer,10,Protection
+HIV/AIDS,15,Vaccination
+Hepatitis,20,Screening
+Leukemia,25,Screening
+Lymphoma,30,Medication
+Gout,20,Diet control
+Gallstones,15,Avoid gluten
+Celiac Disease,10,Medical supervision
+Multiple Sclerosis,5,Medical checkups
+Sickle Cell,10,Medical checkups
+Hemophilia,15,Medication
+Ulcers,20,Healthy diet
+Pancreatitis,25,Eye checkup
+Glaucoma,50,Eye checkup
+Cataract,60,Rest
+Sinusitis,25,Medication
+Eczema,20,Skin care
+Psoriasis,30,Skin care
+Vertigo,20,Avoid triggers
+Bronchitis,15,Medication
+Fibromyalgia,20,Physical therapy
+Dengue,25,Protection
+Malaria,10,Protection
+Chikungunya,10,Protection
